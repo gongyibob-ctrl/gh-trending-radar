@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T18:05:41.714968+00:00",
+  "generatedAt": "2026-12-19T06:08:26.994046+00:00",
   "totals": {
-    "items": 10288,
+    "items": 10298,
     "byBucket": {
       "data": 140,
       "ai-agent": 711,
       "ai-app": 1140,
       "ai-infra": 660,
       "devtool": 453,
-      "other": 6886,
+      "other": 6896,
       "security": 272,
       "web-framework": 26
     },
@@ -17,12 +17,12 @@
       "dev": 1918,
       "both": 1068,
       "C": 1023,
-      "?": 5192,
+      "?": 5202,
       "other": 1
     },
     "bySource": {
       "github_trending": 317,
-      "hn": 4745,
+      "hn": 4755,
       "product_hunt": 5226
     }
   },
@@ -193284,8 +193284,8 @@
         "whisper"
       ],
       "rationale": null,
-      "stars": 17647,
-      "stars7dDelta": 1601,
+      "stars": 17748,
+      "stars7dDelta": 1702,
       "hnPoints": null
     },
     {
@@ -216861,10 +216861,17 @@
       "bucket": "other",
       "audience": "?",
       "tags": [],
-      "topics": [],
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
       "rationale": null,
-      "stars": 8249,
-      "stars7dDelta": 2053,
+      "stars": 8363,
+      "stars7dDelta": 2167,
       "hnPoints": null
     },
     {
@@ -221205,8 +221212,8 @@
         "typescript"
       ],
       "rationale": null,
-      "stars": 45933,
-      "stars7dDelta": 7633,
+      "stars": 46294,
+      "stars7dDelta": 7994,
       "hnPoints": null
     },
     {
@@ -223358,8 +223365,8 @@
       "tags": [],
       "topics": [],
       "rationale": null,
-      "stars": 19828,
-      "stars7dDelta": 10472,
+      "stars": 19994,
+      "stars7dDelta": 10638,
       "hnPoints": null
     },
     {
@@ -228384,7 +228391,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 653
+      "hnPoints": 666
     },
     {
       "id": 10180,
@@ -228404,7 +228411,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 751
+      "hnPoints": 763
     },
     {
       "id": 10181,
@@ -228424,7 +228431,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 547
+      "hnPoints": 570
     },
     {
       "id": 10182,
@@ -228464,7 +228471,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 745
+      "hnPoints": 749
     },
     {
       "id": 10184,
@@ -229124,7 +229131,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 229
+      "hnPoints": 281
     },
     {
       "id": 10217,
@@ -229144,7 +229151,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 444
+      "hnPoints": 501
     },
     {
       "id": 10218,
@@ -229324,7 +229331,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 124
+      "hnPoints": 172
     },
     {
       "id": 10227,
@@ -229344,7 +229351,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 297
+      "hnPoints": 314
     },
     {
       "id": 10228,
@@ -229389,8 +229396,8 @@
         "remotion"
       ],
       "rationale": null,
-      "stars": 3683,
-      "stars7dDelta": 0,
+      "stars": 4257,
+      "stars7dDelta": 574,
       "hnPoints": null
     },
     {
@@ -229417,8 +229424,8 @@
         "windows-11"
       ],
       "rationale": null,
-      "stars": 25885,
-      "stars7dDelta": 0,
+      "stars": 26448,
+      "stars7dDelta": 563,
       "hnPoints": null
     },
     {
@@ -229439,7 +229446,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 195
+      "hnPoints": 424
     },
     {
       "id": 10232,
@@ -229459,13 +229466,13 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 212
+      "hnPoints": 621
     },
     {
       "id": 10233,
       "source": "hn",
       "sourceId": "50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "owner": "matt_d",
       "language": null,
@@ -229479,13 +229486,13 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 351
+      "hnPoints": 514
     },
     {
       "id": 10234,
       "source": "hn",
       "sourceId": "50954030",
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "owner": "p-o",
       "language": null,
@@ -229499,7 +229506,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 22
+      "hnPoints": 162
     },
     {
       "id": 10235,
@@ -229509,7 +229516,7 @@
       "url": "https://news.ycombinator.com/item?id=50950472",
       "owner": "sirobg",
       "language": null,
-      "description": "meet.hn creator here.<p>With meet.hn trending again (https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was &quot;open to the idea long-term&quot;.<p>This was important to me then and it&#x27;s even more important now imho.<p>With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good o",
+      "description": "meet.hn creator here.<p>With meet.hn trending again (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153</a>), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was &quot;open to the idea long-term&quot;.<p>This was important to me then and it&#x27;s even more important now imho.<p>With the AI boom, ideas matter more than ever and the s",
       "createdAt": null,
       "firstSeenAt": "2026-12-18T17:57:17+00:00",
       "bucket": "other",
@@ -229519,7 +229526,7 @@
       "rationale": null,
       "stars": null,
       "stars7dDelta": null,
-      "hnPoints": 208
+      "hnPoints": 338
     },
     {
       "id": 10236,
@@ -230169,7 +230176,7 @@
       "url": "https://www.producthunt.com/products/vaultite",
       "owner": null,
       "language": null,
-      "description": "In knowledge base that you and all your AIs write together Discussion | Link",
+      "description": "An knowledge base that you and all your AIs write together Discussion | Link",
       "createdAt": null,
       "firstSeenAt": "2026-12-18T18:03:11+00:00",
       "bucket": "other",
@@ -230580,6 +230587,206 @@
       "stars": null,
       "stars7dDelta": null,
       "hnPoints": null
+    },
+    {
+      "id": 10289,
+      "source": "hn",
+      "sourceId": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "owner": "surprisetalk",
+      "language": null,
+      "description": null,
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:57:01+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 296
+    },
+    {
+      "id": 10290,
+      "source": "hn",
+      "sourceId": "50957517",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "owner": "giancarlostoro",
+      "language": null,
+      "description": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:57:15+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 436
+    },
+    {
+      "id": 10291,
+      "source": "hn",
+      "sourceId": "50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "owner": "qwertyforce",
+      "language": null,
+      "description": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:57:27+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 117
+    },
+    {
+      "id": 10292,
+      "source": "hn",
+      "sourceId": "50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "owner": "modulovalue",
+      "language": null,
+      "description": null,
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:57:38+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 394
+    },
+    {
+      "id": 10293,
+      "source": "hn",
+      "sourceId": "50954980",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "owner": "rendx",
+      "language": null,
+      "description": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.&quot;</i>",
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:57:49+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 259
+    },
+    {
+      "id": 10294,
+      "source": "hn",
+      "sourceId": "50921806",
+      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+      "owner": "eismcc",
+      "language": null,
+      "description": null,
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:58:14+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 33
+    },
+    {
+      "id": 10295,
+      "source": "hn",
+      "sourceId": "50953555",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "url": "https://news.ycombinator.com/item?id=50953555",
+      "owner": "dw1014",
+      "language": null,
+      "description": "Is anyone noticing an uptick of odd typos? I&#x27;m used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.<p>Recently, I&#x27;ve come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.<p>Perhaps ther",
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:58:36+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 77
+    },
+    {
+      "id": 10296,
+      "source": "hn",
+      "sourceId": "50957731",
+      "title": "AIs Shouldn't Be Landlords",
+      "url": "https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/",
+      "owner": "swingender",
+      "language": null,
+      "description": null,
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:59:14+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 17
+    },
+    {
+      "id": 10297,
+      "source": "hn",
+      "sourceId": "50955630",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "owner": "mikhael",
+      "language": null,
+      "description": null,
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:59:23+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 158
+    },
+    {
+      "id": 10298,
+      "source": "hn",
+      "sourceId": "50961357",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "owner": "nullbio",
+      "language": null,
+      "description": null,
+      "createdAt": null,
+      "firstSeenAt": "2026-12-19T05:59:31+00:00",
+      "bucket": "other",
+      "audience": "?",
+      "tags": [],
+      "topics": [],
+      "rationale": null,
+      "stars": null,
+      "stars7dDelta": null,
+      "hnPoints": 13
     }
   ]
 }
